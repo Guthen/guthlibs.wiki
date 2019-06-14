@@ -44,7 +44,7 @@ print( Vector2( 500, 10 ) + Vector2( 100, 45 ) ) -- > x: 600; y: 55
 -- sub
 print( Vector2( 500, 10 ) - Vector2( 100, 45 ) ) -- > x: 400; y: -35
 -- multiply
-print( Vector2( 500, 10 ) * Vector2( 100, 45 ) ) -- > x: x: 50000; y: 450
+print( Vector2( 500, 10 ) * Vector2( 100, 45 ) ) -- > x: 50000; y: 450
 -- divise
 print( Vector2( 500, 10 ) / Vector2( 100, 45 ) ) -- > x: 5; y: 0
 ```
