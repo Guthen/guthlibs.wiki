@@ -5,4 +5,4 @@ Here, you will be able to know how to use the differents libraries.
 
 ### Know more about :
 + [Color library;](https://github.com/Guthen/guthlibs/wiki/Lib:-Color)
-+ [Vector2 library;](https://github.com/Guthen/guthlibs/wiki/Lib:-Vector2);
++ [Vector2 library;](https://github.com/Guthen/guthlibs/wiki/Lib:-Vector2)
