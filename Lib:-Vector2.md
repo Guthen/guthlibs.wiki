@@ -36,12 +36,14 @@ yourVector2:Lenght() --> return the lenght/magnitude of the vector (can also be 
 yourVector2:Distance( v ) --> return the pythagorean distance between two vectors
 yourVector2:DistToSqr( v ) --> return the squared distance between two vectors
 yourVector2:GetNormal() --> return the normal of the vector
+yourVector2:GetOpposite() --> return the opposite of this vector
 
 --  > Functions which modify
 yourVector2:SetX( x ) --> change the x value
 yourVector2:SetY( y ) --> change the y value
 yourVector2:Zero() --> set each field to 0
 yourVector2:Normalize() --> normalize the vector 
+yourVector2:Opposite() --> set the vector as its opposite
 ```
 
 ## Can we add/sub/multiply/divise Vector2 together ?
