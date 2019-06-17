@@ -25,7 +25,7 @@ Hook.SetDebug( state ) --> set this to 'false' to desactivate print
 Yes :
 
 ```lua
-Hook = require( "hook" )
+Hook = require( "hook" ) --> import the library
 
 Hook.Add( "Testing", "Blabla", function( ... ) -- adding a hook with a given 'eventName' and 'id'
     print( ... )
@@ -35,6 +35,7 @@ Hook.Add( "Testing", "Blabla2", function()
 end ) 
 Hook.Call( "Testing", nil, "Hey,", "how", "are", "you", "?" ) --> call all hooks with "Testing" in their 'eventName' and give it some args
 Hook.Call( "Testing", "Blabla2" ) --> call the hook with event name: "Testing" and id: "Blabla2" and give any args
+
 -- > Outputs:
 -- Add hook with event 'Testing' and id 'Blabla'
 -- Add hook with event 'Testing' and id 'Blabla2'
