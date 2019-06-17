@@ -32,16 +32,16 @@ yourVector2:Angle() --> return the vector angle
 yourVector2:WithinBox( startVector, endVector ) --> return if yourVector2 is inner the box represented by the two others vectors
 yourVector2:Dot( v ) --> return the dot product of yourVector2 and v
 yourVector2:IsZero() --> return is each field is equal to 0
-yourVector2:Zero() --> set each field to 0
 yourVector2:Lenght() --> return the lenght/magnitude of the vector (can also be get with "#yourVector2")
 yourVector2:Distance( v ) --> return the pythagorean distance between two vectors
 yourVector2:DistToSqr( v ) --> return the squared distance between two vectors
 yourVector2:GetNormal() --> return the normal of the vector
-yourVector2:Normalize() --> normalize the vector 
 
 --  > Functions which modify
 yourVector2:SetX( x ) --> change the x value
 yourVector2:SetY( y ) --> change the y value
+yourVector2:Zero() --> set each field to 0
+yourVector2:Normalize() --> normalize the vector 
 ```
 
 ## Can we add/sub/multiply/divise Vector2 together ?
